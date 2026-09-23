@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2ec35f2e65b5db43faa2dec5",
+  "owner": "qpbs6vkgf",
+  "repo": "page-20b021cbf8493d048850048a",
+  "title": "天天网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "20b021cbf8493d048850048a",
+      "a": "天天网络",
+      "b": "机场官网线路发布页",
+      "entity": "天天网络",
+      "brand": "天天网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6203cc677ad695ff6ca44195e94840f58e4b741d4cff772349825b01c28d1bea",
+      "content": {
+        "primary_entity": "天天网络",
+        "keyword1": "天天网络",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑客户端：Windows 用 Clash Verge，macOS 用 ClashX Pro，iOS 用 Shadowrocket，Android 用 Clash Meta，路由器用 OpenClash。具体兼容版本以各客户端项目文档为准。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先按设备数挑好套餐，再导入订阅开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松接入",
+          "AI_DESCRIPTION": "，天天网络提供基础版、旗舰版与团队版三档订阅，月付从 ¥15 到 ¥85，年付分别 ¥150、¥350、¥850。流量从 100GB 到 1000GB，设备数由 3 台到 20 台，旗舰版含 IPLC 专线与流媒体解锁，团队版支持企业定制路由。",
+          "AI_FAQ_ANSWER_1": "基础版适合单人日常使用，每月 100GB、3 台设备；旗舰版 300GB、5 台设备，含专线节点；团队版 1000GB、20 台设备，适合小型团队或家庭多设备。",
+          "AI_FAQ_ANSWER_2": "一般可用 Clash Verge、ClashX Pro、Shadowrocket、Clash Meta、OpenClash 等客户端导入订阅。不同系统版本兼容性有差异，建议对照所用客户端的项目说明确认。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出限制时新设备可能无法连接，可在客户端退出其他设备后再试。",
+          "AI_FAQ_ANSWER_4": "天天网络支持月付与年付，年付更划算，例如基础版月付 ¥15、年付 ¥150，旗舰版月付 ¥35、年付 ¥350，团队版月付 ¥85、年付 ¥850。",
+          "AI_FAQ_ANSWER_5": "IPLC 专线主要面向游戏和低延迟场景，旗舰版与团队版包含相关节点；普通线路适合网页浏览和视频。可按实际网络环境切换节点测试效果。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "天天网络不同套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "天天网络订阅支持哪些客户端？",
+          "AI_FAQ_QUESTION_3": "设备数量超出限制会怎样？",
+          "AI_FAQ_QUESTION_4": "天天网络支持哪些付费周期？",
+          "AI_FAQ_QUESTION_5": "IPLC 专线和普通线路有什么区别？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐匹配、设备支持到专线优化，天天网络围绕实际使用场景提供订阅选择。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版 300GB、5 台，团队版 1000GB、20 台，按用量选档。",
+          "AI_FEATURE_TEXT_2": "Windows、macOS、iOS、Android 与路由器均有常用客户端可选，导入订阅即可配置。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版含 IPLC 专线节点，针对游戏和低延迟场景优化，减少高峰时段波动。",
+          "AI_FEATURE_TITLE_1": "三档套餐对比",
+          "AI_FEATURE_TITLE_2": "多平台客户端",
+          "AI_FEATURE_TITLE_3": "专线加速优化",
+          "AI_GUIDE_INTRO": "按需选套餐、确认设备与客户端兼容、导入订阅配置，三步即可开始使用天天网络。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "天天网络提供基础版、旗舰版与团队版三档海外加速订阅，覆盖 3 到 20 台设备、100GB 到 1000GB 月流量，支持常用客户端导入订阅，旗舰版与团队版含 IPLC 专线，适合游戏与流媒体场景。",
+          "AI_HERO_SUBTITLE": "多档订阅，设备按需选",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "3 到 20 台设备可选",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线",
+          "AI_PLANS_INTRO": "天天网络三档套餐按月流量、设备数和线路类型区分：基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求和同时在线设备数选择基础版、旗舰版或团队版，年付价格更优惠。",
+          "AI_STEP_TEXT_2": "确认所用设备系统与客户端版本，参考对应客户端项目文档了解订阅导入方式。",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅地址，选择节点并连接，根据网络情况切换线路测试延迟。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TITLE_2": "查适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "天天网络多档订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bmsbxwd.cn",
+    "host": "bmsbxwd.cn"
+  },
+  "file_hashes": {
+    "index.html": "628c0e1ede29c644277491c36006a5348210073e8e4c92b0f37042d42706ce06",
+    "sitemap.xml": "d0ee8570fe746f87f05f86ec10acd11e83c9558cdaa043c0f8b4722f49a0079f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bad216782002272ed2caa83c982b3fb2b7b150fb6facd00ee75636bc809f3d80",
+    "robots.txt": "387074c0c5639588c6701b846c9e72e0a6bc29e7faf2e567b3772e9568f743a5",
+    "45b7860250550bd393e3fdf738d260bc.txt": "f61c8b3ffdd47306a094509720fff5c64674436acf057964323ba788f78e78a1"
+  },
+  "revision": "8fc90dae4c42e5433f7702980e997bfa51041b188f271f7c065bef775fbedae4"
+}
